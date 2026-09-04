@@ -1,0 +1,35 @@
+{
+  "creativetab.ancient_alchemist.alchemist_items_tab" : "The Ancient Alchemist",
+  "creativetab.ancient_alchemist.blood_items_tab" : "Blood Alchemy",
+  "creativetab.ancient_alchemist.tear_items_tab" : "Nether Alchemy",
+  "creativetab.ancient_alchemist.sculk_items_tab" : "Sculk Alchemy",
+  "creativetab.ancient_alchemist.void_items_tab" : "Void Alchemy",
+
+  "death.attack.bleeding": "%1$s has bled out!",
+
+  "effect.ancient_alchemist.blood_loss" : "Blood Loss",
+  "effect.ancient_alchemist.blood_lust" : "Blood Lust",
+
+  "item.ancient_alchemist.eternal_carrot" : "Eternal Carrot",
+  "item.ancient_alchemist.empty_vial" : "Empty Vial",
+  "item.ancient_alchemist.nether_star_shard" : "Star Shard",
+  "item.ancient_alchemist.nether_star_powder" : "Star Powder",
+  "item.ancient_alchemist.nether_star_powder_bag" : "Star Powder Bag",
+  "item.ancient_alchemist.diamond_shard" : "Diamond Shard",
+  "item.ancient_alchemist.netherite_nugget" : "Netherite Nugget",
+  "item.ancient_alchemist.stinger" : "Stinger",
+  "item.ancient_alchemist.blood_vial" : "Blood Vial",
+  "item.ancient_alchemist.bloodstained_ingot" : "Bloodstained Ingot",
+  "item.ancient_alchemist.tear_vial" : "Tear Vial",
+  "item.ancient_alchemist.nethertear_ingot" : "Nethertear Ingot",
+  "item.ancient_alchemist.sculk_vial" : "Sculk Vial",
+  "item.ancient_alchemist.sculkassimilated_ingot" : "Sculkassimilated Ingot",
+  "item.ancient_alchemist.void_vial" : "Void Vial",
+  "item.ancient_alchemist.voidinfused_ingot" : "Voidinfused Ingot",
+
+  "block.ancient_alchemist.bloodstained_block" : "Bloodstained Block",
+  "block.ancient_alchemist.nethertear_block" : "Nethertear Block",
+  "block.ancient_alchemist.sculkassimilated_block" : "Sculkassimilated Block",
+  "block.ancient_alchemist.voidinfused_block" : "Voidinfused Block"
+
+}
