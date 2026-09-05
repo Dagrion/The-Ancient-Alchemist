@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ancient_alchemist:block/infusing_forge"
+    },
+    "facing=south": {
+      "model": "ancient_alchemist:block/infusing_forge",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "ancient_alchemist:block/infusing_forge",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "ancient_alchemist:block/infusing_forge",
+      "y": 270
+    }
+  }
+}

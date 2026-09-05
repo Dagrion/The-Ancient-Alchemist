@@ -1,0 +1,14 @@
+{
+  "type": "ancient_alchemist:infusion_forge",
+  "vial": {
+    "item": "ancient_alchemist:void_vial"
+  },
+  "addition": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "ancient_alchemist:voidinfused_ingot",
+    "count": 1
+  },
+  "crafting_time": 900
+}

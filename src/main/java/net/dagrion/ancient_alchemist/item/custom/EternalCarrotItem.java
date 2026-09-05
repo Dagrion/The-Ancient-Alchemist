@@ -5,9 +5,9 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
-public class EternalCarrot extends Item {
+public class EternalCarrotItem extends Item {
 
-    public EternalCarrot(Properties properties) {
+    public EternalCarrotItem(Properties properties) {
         super(properties);
     }
     @Override

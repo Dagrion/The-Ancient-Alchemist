@@ -1,6 +1,7 @@
 package net.dagrion.ancient_alchemist.block;
 
 import net.dagrion.ancient_alchemist.AncientAlchemist;
+import net.dagrion.ancient_alchemist.block.custom.InfusingForgeBlock;
 import net.dagrion.ancient_alchemist.item.ModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -28,6 +29,8 @@ public class ModBlocks {
     public static final DeferredBlock<Block> VOIDINFUSED_BLOCK = registerBlock("voidinfused_block", () -> new Block(BlockBehaviour.Properties.of()
             .strength(50.0F, 1200.0F).requiresCorrectToolForDrops().sound(SoundType.NETHERITE_BLOCK).mapColor(MapColor.COLOR_BLACK)));
 
+    public static final DeferredBlock<Block> INFUSING_FORGE = registerBlock("infusing_forge",
+            () -> new InfusingForgeBlock(BlockBehaviour.Properties.of().noOcclusion()));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toRetern = BLOCKS.register(name, block);

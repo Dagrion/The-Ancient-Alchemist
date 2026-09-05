@@ -1,11 +1,18 @@
 package net.dagrion.ancient_alchemist;
 
 import net.dagrion.ancient_alchemist.block.ModBlocks;
+import net.dagrion.ancient_alchemist.block.entity.ModBlockEntities;
 import net.dagrion.ancient_alchemist.datagen.DataGenerators;
 import net.dagrion.ancient_alchemist.effect.ModEffects;
 import net.dagrion.ancient_alchemist.item.ModCreativeModeTabs;
 import net.dagrion.ancient_alchemist.item.ModItems;
+import net.dagrion.ancient_alchemist.recipe.ModRecipes;
+import net.dagrion.ancient_alchemist.screen.ModMenuTypes;
+import net.dagrion.ancient_alchemist.screen.custom.InfusionForgeScreen;
 import net.dagrion.ancient_alchemist.util.ModDamageTypes;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -39,15 +46,16 @@ public class AncientAlchemist {
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
 
         ModEffects.register(modEventBus);
         ModDamageTypes.register(modEventBus);
 
+        ModMenuTypes.register(modEventBus);
+        ModRecipes.register(modEventBus);
 
-        // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
-        // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
 
@@ -59,5 +67,18 @@ public class AncientAlchemist {
 
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
+    }
+
+    @EventBusSubscriber(modid = MOD_ID, value = Dist.CLIENT)
+    public static class ClientModEvents {
+        @SubscribeEvent
+        public static void registerScreens(RegisterMenuScreensEvent event) {
+            event.register(
+                    ModMenuTypes.INFUSION_FORGE_MENU.get(),
+                    InfusionForgeScreen::new
+            );
+        }
+
+
     }
 }

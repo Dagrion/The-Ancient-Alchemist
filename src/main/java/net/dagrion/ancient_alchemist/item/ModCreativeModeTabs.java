@@ -29,6 +29,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.NETHER_STAR_POWDER);
                         output.accept(ModItems.NETHER_STAR_POWDER_BAG);
 
+                        output.accept(ModBlocks.INFUSING_FORGE);
+
                     }).build());
 
     public static final Supplier<CreativeModeTab> BLOOD_ITEMS_TAB = CREATIVE_MODE_TAB.register("blood_items_tab",

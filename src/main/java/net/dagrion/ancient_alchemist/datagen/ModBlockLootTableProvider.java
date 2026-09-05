@@ -21,6 +21,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.SCULKASSIMILATED_BLOCK.get());
         dropSelf(ModBlocks.VOIDINFUSED_BLOCK.get());
 
+        dropSelf(ModBlocks.INFUSING_FORGE.get());
+
     }
 
     @Override

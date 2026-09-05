@@ -1,10 +1,12 @@
 package net.dagrion.ancient_alchemist.datagen;
 
 import net.dagrion.ancient_alchemist.AncientAlchemist;
+import net.dagrion.ancient_alchemist.item.ModItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.world.level.block.Block;
+import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import org.jetbrains.annotations.Nullable;
 
@@ -18,6 +20,8 @@ public class ModItemTagProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
+        tag(Tags.Items.NUGGETS)
+                .add(ModItems.DIAMOND_SHARD.get());
 
     }
 }

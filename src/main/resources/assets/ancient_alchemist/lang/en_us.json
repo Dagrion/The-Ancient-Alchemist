@@ -30,6 +30,7 @@
   "block.ancient_alchemist.bloodstained_block" : "Bloodstained Block",
   "block.ancient_alchemist.nethertear_block" : "Nethertear Block",
   "block.ancient_alchemist.sculkassimilated_block" : "Sculkassimilated Block",
-  "block.ancient_alchemist.voidinfused_block" : "Voidinfused Block"
+  "block.ancient_alchemist.voidinfused_block" : "Voidinfused Block",
+  "block.ancient_alchemist.infusing_forge" : "Infusing Forge"
 
 }
