@@ -1,5 +1,8 @@
 package net.dagrion.ancient_alchemist;
 
+import net.dagrion.ancient_alchemist.block.entity.ModBlockEntities;
+import net.dagrion.ancient_alchemist.client.renderer.AltarItemRenderer;
+import net.dagrion.ancient_alchemist.client.renderer.PedestalItemRenderer;
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -7,6 +10,7 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
@@ -27,5 +31,18 @@ public class AncientAlchemistClient {
         // Some client setup code
         AncientAlchemist.LOGGER.info("HELLO FROM CLIENT SETUP");
         AncientAlchemist.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+    }
+    @SubscribeEvent
+    public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
+
+        event.registerBlockEntityRenderer(
+                ModBlockEntities.ALTAR_BE.get(),
+                AltarItemRenderer::new
+        );
+
+        event.registerBlockEntityRenderer(
+                ModBlockEntities.PEDESTAL_BE.get(),
+                PedestalItemRenderer::new
+        );
     }
 }

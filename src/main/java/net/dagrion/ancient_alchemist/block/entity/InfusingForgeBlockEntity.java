@@ -1,9 +1,8 @@
 package net.dagrion.ancient_alchemist.block.entity;
 
 import net.dagrion.ancient_alchemist.item.ModItems;
-import net.dagrion.ancient_alchemist.item.custom.VialItem;
-import net.dagrion.ancient_alchemist.recipe.InfusionForgeRecipe;
-import net.dagrion.ancient_alchemist.recipe.InfusionForgeRecipeInput;
+import net.dagrion.ancient_alchemist.recipe.custom.InfusionForgeRecipe;
+import net.dagrion.ancient_alchemist.recipe.custom.InfusionForgeRecipeInput;
 import net.dagrion.ancient_alchemist.recipe.ModRecipes;
 import net.dagrion.ancient_alchemist.screen.custom.InfusionForgeMenu;
 import net.minecraft.core.BlockPos;
@@ -47,7 +46,8 @@ public class InfusingForgeBlockEntity extends BlockEntity implements MenuProvide
         @Override
         public boolean isItemValid(int slot, ItemStack stack) {
             return switch (slot) {
-                case INPUT_VIAL -> stack.getItem() instanceof VialItem;
+                case INPUT_VIAL -> true;
+                // stack.getItem() instanceof VialItem (to lock the input to certain items)
                 case INPUT_SLOT -> true;
                 case OUTPUT_SLOT -> true;
                 default -> false;

@@ -1,0 +1,14 @@
+{
+  "type": "ancient_alchemist:infusion_forge",
+  "vial": {
+    "item": "minecraft:iron_ingot"
+  },
+  "addition": {
+    "item": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "ancient_alchemist:white_gold_ingot",
+    "count": 2
+  },
+  "crafting_time": 200
+}

@@ -1,0 +1,14 @@
+{
+  "type": "ancient_alchemist:infusion_forge",
+  "vial": {
+    "item": "minecraft:water_bucket"
+  },
+  "addition": {
+    "item": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "ancient_alchemist:oxidized_copper_ingot",
+    "count": 1
+  },
+  "crafting_time": 200
+}

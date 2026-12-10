@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ancient_alchemist:block/goldsmiths_workbench",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ancient_alchemist:block/goldsmiths_workbench",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "ancient_alchemist:block/goldsmiths_workbench",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ancient_alchemist:block/goldsmiths_workbench",
+      "y": 0
+    }
+  }
+}

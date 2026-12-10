@@ -28,8 +28,14 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.NETHER_STAR_SHARD);
                         output.accept(ModItems.NETHER_STAR_POWDER);
                         output.accept(ModItems.NETHER_STAR_POWDER_BAG);
+                        output.accept(ModItems.WHITE_GOLD_INGOT);
+                        output.accept(ModItems.OXIDIZED_COPPER_INGOT);
 
                         output.accept(ModBlocks.INFUSING_FORGE);
+                        output.accept(ModBlocks.PEDESTAL);
+                        output.accept(ModBlocks.ALTAR);
+                        output.accept(ModBlocks.GOLDSMITHS_WORKBENCH);
+                        output.accept(ModBlocks.OREPRINTER);
 
                     }).build());
 

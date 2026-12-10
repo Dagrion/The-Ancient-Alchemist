@@ -1,5 +1,15 @@
 package net.dagrion.ancient_alchemist;
 
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.player.Player;
+import net.dagrion.ancient_alchemist.block.custom.AltarBlock;
+import net.dagrion.ancient_alchemist.block.custom.PedestalBlock;
+import net.dagrion.ancient_alchemist.util.RitualInteraction;
+import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.dagrion.ancient_alchemist.block.ModBlocks;
 import net.dagrion.ancient_alchemist.block.entity.ModBlockEntities;
 import net.dagrion.ancient_alchemist.datagen.DataGenerators;
@@ -57,6 +67,7 @@ public class AncientAlchemist {
         modEventBus.addListener(this::addCreative);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
@@ -69,6 +80,40 @@ public class AncientAlchemist {
     public void onServerStarting(ServerStartingEvent event) {
     }
 
+    @SubscribeEvent
+    public void onRitualSneakUse(PlayerInteractEvent.RightClickBlock event) {
+        Player player = event.getEntity();
+
+        if (!player.isShiftKeyDown()) {
+            return;
+        }
+
+        Level level = player.level();
+        BlockPos pos = event.getPos();
+        BlockState state = level.getBlockState(pos);
+
+        boolean isAltar = state.getBlock() instanceof AltarBlock;
+
+        boolean isPedestal = state.getBlock() instanceof PedestalBlock;
+
+        if (!isAltar && !isPedestal) {
+            return;
+        }
+
+        event.setCanceled(true);
+        event.setCancellationResult(InteractionResult.sidedSuccess(level.isClientSide));
+
+        if (!level.isClientSide) {
+            RitualInteraction.interact(
+                    level,
+                    pos,
+                    player,
+                    player.getItemInHand(event.getHand()),
+                    true
+            );
+        }
+    }
+
     @EventBusSubscriber(modid = MOD_ID, value = Dist.CLIENT)
     public static class ClientModEvents {
         @SubscribeEvent
@@ -78,7 +123,5 @@ public class AncientAlchemist {
                     InfusionForgeScreen::new
             );
         }
-
-
     }
 }

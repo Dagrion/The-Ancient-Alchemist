@@ -1,4 +1,4 @@
-package net.dagrion.ancient_alchemist.recipe;
+package net.dagrion.ancient_alchemist.recipe.custom;
 
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeInput;

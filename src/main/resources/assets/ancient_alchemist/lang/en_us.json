@@ -26,11 +26,17 @@
   "item.ancient_alchemist.sculkassimilated_ingot" : "Sculkassimilated Ingot",
   "item.ancient_alchemist.void_vial" : "Void Vial",
   "item.ancient_alchemist.voidinfused_ingot" : "Voidinfused Ingot",
+  "item.ancient_alchemist.white_gold_ingot" : "White Gold Ingot",
+  "item.ancient_alchemist.oxidized_copper_ingot" : "Oxidized Copper Ingot",
 
   "block.ancient_alchemist.bloodstained_block" : "Bloodstained Block",
   "block.ancient_alchemist.nethertear_block" : "Nethertear Block",
   "block.ancient_alchemist.sculkassimilated_block" : "Sculkassimilated Block",
   "block.ancient_alchemist.voidinfused_block" : "Voidinfused Block",
-  "block.ancient_alchemist.infusing_forge" : "Infusing Forge"
+  "block.ancient_alchemist.infusing_forge" : "Infusing Forge",
+  "block.ancient_alchemist.ritual_pedestal" : "Ritual Pedestal",
+  "block.ancient_alchemist.ritual_altar" : "Ritual Altar",
+  "block.ancient_alchemist.goldsmiths_workbench" : "Goldsmith's Workbench",
+  "block.ancient_alchemist.oreprinter" : "Ore Printer"
 
 }

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "ancient_alchemist:block/ritual_pedestal_lower"
+    },
+    "half=upper": {
+      "model": "ancient_alchemist:block/ritual_pedestal_upper"
+    }
+  }
+}

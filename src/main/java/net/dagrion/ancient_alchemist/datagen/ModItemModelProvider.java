@@ -29,5 +29,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         basicItem(ModItems.SCULKASSIMILATED_INGOT.get());
         basicItem(ModItems.VOID_VIAL.get());
         basicItem(ModItems.VOIDINFUSED_INGOT.get());
+        basicItem(ModItems.WHITE_GOLD_INGOT.get());
+        basicItem(ModItems.OXIDIZED_COPPER_INGOT.get());
     }
 }
